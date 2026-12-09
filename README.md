@@ -1,16 +1,25 @@
-## Hi there 👋
+# Jean Pierre Vásquez Aniceto
 
-<!--
-**jeanpierrev28/jeanpierrev28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Bachiller en Ingeniería Industrial · Data Quality · Reporting · BI**
 
-Here are some ideas to get you started:
+📍 Trujillo, Perú (UTC-5) · 💼 Busco un rol 100 % remoto, tiempo completo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Trabajo con datos operativos: los valido, los depuro y los convierto en reportes y dashboards. Más de 2 años de experiencia en abastecimiento, calidad de datos y reportes (ALIDRIVER (Aliclik App), Mannucci Motors, Besalco Stracon).
+
+## Herramientas
+
+Excel avanzado (VBA, Power Query) · Power BI (modelado, DAX básico) · SQL básico · SAP S/4HANA MM
+
+## Portafolio (datos 100 % sintéticos o públicos)
+
+Casos inspirados en problemas reales de mi experiencia, sin datos confidenciales.
+
+| Proyecto | Stack | Estado |
+|---|---|---|
+| Validación automática de pedidos | VBA, Power Query | En construcción |
+| Dashboard de compras y almacén | Power BI | En construcción |
+| Análisis logístico | SQL | En construcción |
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/jeanpierrevasquezaniceto) · jeanpierrevasquez6@gmail.com
