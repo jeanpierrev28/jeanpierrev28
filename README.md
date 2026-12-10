@@ -17,7 +17,7 @@ Casos inspirados en problemas reales de mi experiencia, sin datos confidenciales
 | Proyecto | Stack | Estado |
 |---|---|---|
 | [Validación automática de pedidos](https://github.com/jeanpierrev28/validacion-pedidos-vba) | VBA, Power Query | Completo |
-| Dashboard de compras y almacén | Power BI | En construcción |
+| [Dashboard de compras y almacén](https://github.com/jeanpierrev28/dashboard-compras-almacen-powerbi) | Power BI | Completo |
 | Análisis logístico | SQL | En construcción |
 
 ## Contacto
